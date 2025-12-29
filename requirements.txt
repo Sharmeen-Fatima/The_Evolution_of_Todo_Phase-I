@@ -1,0 +1,2 @@
+# Phase 1: No external runtime dependencies
+# Standard library only
